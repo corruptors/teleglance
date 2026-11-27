@@ -1,0 +1,3 @@
+# Only needed for the collector's live Bot API mode (--mode live).
+# The fixture demo runs on the standard library alone.
+requests>=2.31
