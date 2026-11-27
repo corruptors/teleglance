@@ -1,0 +1,148 @@
+{
+ "source": "phase-1 digest (fixtures demo run, 2026-11-23) — static snapshot for phase 2a",
+ "counts": {
+  "read": 16,
+  "duplicates_collapsed": 2,
+  "own_messages_excluded": 1,
+  "needs_you": 5,
+  "fyi": 2,
+  "noise": 6,
+  "handled": 8
+ },
+ "queue": [
+  {
+   "level": "needs_reply",
+   "marker": "▲",
+   "sender": "Maya Chen",
+   "chat_title": "Maya Chen",
+   "chat_id": 501,
+   "message_id": 101,
+   "date": "2026-11-23T09:41:00+07:00",
+   "score": 115,
+   "reasons": [
+    "dm base +40",
+    "VIP sender +30",
+    "question awaiting reply +20",
+    "deadline/time signal +15",
+    "money signal +10"
+   ],
+   "gist": "Quick question about Friday's invoice — can we move it to Monday?",
+   "glance": "▲ Maya Chen — Quick question about Friday's invoice — can we move it to Monday?",
+   "rank": 1,
+   "text": "Quick question about Friday's invoice — can we move it to Monday? And does the amount include the revision round?"
+  },
+  {
+   "level": "needs_reply",
+   "marker": "▲",
+   "sender": "Mom",
+   "chat_title": "Mom",
+   "chat_id": 503,
+   "message_id": 105,
+   "date": "2026-11-23T10:20:00+07:00",
+   "score": 105,
+   "reasons": [
+    "dm base +40",
+    "VIP sender +30",
+    "question awaiting reply +20",
+    "deadline/time signal +15"
+   ],
+   "gist": "Can you call me tonight when you are free?",
+   "glance": "▲ Mom — Can you call me tonight when you are free?",
+   "rank": 2,
+   "text": "Can you call me tonight when you are free? Nothing urgent, just want to catch up."
+  },
+  {
+   "level": "needs_reply",
+   "marker": "▲",
+   "sender": "Rudi Hartono",
+   "chat_title": "Kite Builders",
+   "chat_id": -1001,
+   "message_id": 201,
+   "date": "2026-11-23T10:12:00+07:00",
+   "score": 75,
+   "reasons": [
+    "group base +15",
+    "mentions you +25",
+    "question awaiting reply +20",
+    "deadline/time signal +15"
+   ],
+   "gist": "@damaidams can you check the PR today?",
+   "glance": "▲ Rudi Hartono — @damaidams can you check the PR today?",
+   "rank": 3,
+   "text": "@damaidams can you check the PR today? The deploy is blocked on your review."
+  },
+  {
+   "level": "needs_reply",
+   "marker": "▲",
+   "sender": "Brian Osei",
+   "chat_title": "Brian Osei",
+   "chat_id": 502,
+   "message_id": 103,
+   "date": "2026-11-23T10:05:00+07:00",
+   "score": 65,
+   "reasons": [
+    "dm base +40",
+    "deadline/time signal +15",
+    "money signal +10"
+   ],
+   "gist": "Update: the client moved the deadline to Friday.",
+   "glance": "▲ Brian Osei — Update: the client moved the deadline to Friday.",
+   "rank": 4,
+   "text": "Update: the client moved the deadline to Friday. The $800 payment lands right after your sign-off."
+  },
+  {
+   "level": "needs_reply",
+   "marker": "▲",
+   "sender": "Dewi Lestari",
+   "chat_title": "Dewi — PT Arunika",
+   "chat_id": 504,
+   "message_id": 106,
+   "date": "2026-11-23T10:31:00+07:00",
+   "score": 65,
+   "reasons": [
+    "dm base +40",
+    "deadline/time signal +15",
+    "money signal +10"
+   ],
+   "gist": "Please send the final invoice today — finance closes the books at 17:00.",
+   "glance": "▲ Dewi Lestari — Please send the final invoice today — finance closes the books at 17:00.",
+   "rank": 5,
+   "text": "Please send the final invoice today — finance closes the books at 17:00. The total is $1,250."
+  },
+  {
+   "level": "fyi",
+   "marker": "●",
+   "sender": "Brian Osei",
+   "chat_title": "Brian Osei",
+   "chat_id": 502,
+   "message_id": 102,
+   "date": "2026-11-23T09:52:00+07:00",
+   "score": 40,
+   "reasons": [
+    "dm base +40"
+   ],
+   "gist": "Sent the contract draft to your email — it is with legal now, no action needed from you yet.",
+   "glance": "● Brian Osei — Sent the contract draft to your email — it is with legal now, no action needed from you yet.",
+   "rank": 6,
+   "text": "Sent the contract draft to your email — it is with legal now, no action needed from you yet."
+  },
+  {
+   "level": "fyi",
+   "marker": "●",
+   "sender": "Solana Alpha",
+   "chat_title": "Solana Alpha",
+   "chat_id": -1002,
+   "message_id": 301,
+   "date": "2026-11-23T09:30:00+07:00",
+   "score": 30,
+   "reasons": [
+    "group base +15",
+    "deadline/time signal +15"
+   ],
+   "gist": "Mint window opens at 14:00 today, whitelist only — set your alarms.",
+   "glance": "● Solana Alpha — Mint window opens at 14:00 today, whitelist only — set your alarms.",
+   "rank": 7,
+   "text": "Mint window opens at 14:00 today, whitelist only — set your alarms."
+  }
+ ]
+}
