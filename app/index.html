@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>TeleGlance</title>
+    <style>
+      body {
+        font-family: system-ui, sans-serif;
+        margin: 2rem;
+        background: #0a0f0a;
+        color: #9fdc9f;
+      }
+      #status {
+        opacity: 0.75;
+        font-size: 0.85rem;
+        margin-bottom: 1rem;
+        white-space: pre-wrap;
+      }
+      .item {
+        cursor: pointer;
+        padding: 0.35rem 0;
+      }
+      .item:hover {
+        text-decoration: underline;
+      }
+      pre {
+        white-space: pre-wrap;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>TeleGlance</h1>
+    <div id="status">starting…</div>
+    <div id="fallback"></div>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
